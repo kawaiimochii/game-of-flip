@@ -4,6 +4,9 @@ const MAX_PLAYERS = 7;
 const NEXT_TURN_DELAY = 1000;
 const SETUP_CHANCE = 0.1;
 
+const EASY_PLAYER = "david";
+const EASY_CHALLENGES = ["10 Push-ups", "10 Squats", "5s Balance", "Frontflip", "Pull over", "Seat Drop", "Full in Dub Full Hyper Hook Out", "10 Hampelmann"]; 
+
 const SURFACES = [
   { id: "ground", label: "Ground", phrase: "on the Ground", change: 1 },
   { id: "grass", label: "Grass", phrase: "on Grass", change: 1 },
@@ -247,6 +250,18 @@ function trickOptions() {
 }
 
 function randomTrick() {
+  const player = state.players[state.turn];
+
+  // Give the selected player simple, non-acrobatic challenges.
+  if (player.name.trim().toLowerCase() === EASY_PLAYER.trim().toLowerCase()) {
+    return {
+      trick: { name: randomItem(EASY_CHALLENGES), level: 1 },
+      surface: { phrase: "" },
+      setup: NO_SETUP,
+      level: 1
+    };
+  }
+
   const options = trickOptions();
   const plain = options.filter(option => option.setup === NO_SETUP);
   const withSetup = options.filter(option => option.setup !== NO_SETUP);
