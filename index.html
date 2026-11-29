@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Game of FLIP</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bowlby+One&family=Archivo:wght@500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <h1 class="logo">
+      <small>Game of</small>
+      <span>F</span><span>L</span><span>I</span><span>P</span>
+    </h1>
+
+    <section id="screen-players" class="screen active">
+      <h2>How many players?</h2>
+      <div id="player-count" class="choice-grid"></div>
+    </section>
+
+    <section id="screen-names" class="screen">
+      <h2>Who's playing?</h2>
+      <form id="names-form">
+        <div id="name-inputs" class="name-inputs"></div>
+        <div class="row">
+          <button type="button" class="btn ghost" data-back="screen-players">Back</button>
+          <button type="submit" class="btn">Next</button>
+        </div>
+      </form>
+    </section>
+
+    <section id="screen-options" class="screen">
+      <h2>What do you have?</h2>
+      <p class="hint">Tap every surface you can flip on</p>
+      <div id="surface-options" class="choice-grid"></div>
+      <h2 class="spaced">How hard?</h2>
+      <p class="hint">Pick one or more difficulties</p>
+      <div id="level-options" class="choice-grid"></div>
+      <p id="options-error" class="error"></p>
+      <div class="row">
+        <button type="button" class="btn ghost" data-back="screen-names">Back</button>
+        <button type="button" id="start-btn" class="btn">Let's go!</button>
+      </div>
+    </section>
+
+    <section id="screen-game" class="screen">
+      <p id="round-label" class="round"></p>
+      <div id="turn-card" class="turn-card">
+        <p id="turn-name" class="turn-name"></p>
+        <p id="trick-setup" class="setup"></p>
+        <p id="trick-name" class="trick"></p>
+        <p id="trick-surface" class="surface"></p>
+        <span id="trick-level" class="level"></span>
+      </div>
+      <div class="row">
+        <button type="button" id="fail-btn" class="btn fail">Fail</button>
+        <button type="button" id="success-btn" class="btn success">Success</button>
+      </div>
+      <p id="feedback" class="feedback"></p>
+      <ul id="scoreboard" class="scoreboard"></ul>
+    </section>
+
+    <section id="screen-winner" class="screen">
+      <div class="trophy">Winner</div>
+      <p id="winner-name" class="winner"></p>
+      <p class="hint">is the last one standing!</p>
+      <div class="row">
+        <button type="button" id="new-game-btn" class="btn ghost">New game</button>
+        <button type="button" id="again-btn" class="btn">Play again</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
