@@ -5,7 +5,7 @@ const NEXT_TURN_DELAY = 1000;
 const SETUP_CHANCE = 0.1;
 
 const EASY_PLAYER = "david";
-const EASY_CHALLENGES = ["10 Push-ups", "10 Squats", "5s Balance", "Frontflip", "Pull over", "Seat Drop", "Full in Dub Full Hyper Hook Out", "10 Hampelmann"]; 
+const EASY_CHALLENGES = ["10 Push-ups", "10 Squats", "5s Balance", "Frontflip", "Pull over", "Seat Drop", "Standing on Ground Triple Full in dub back Quint Full Hyper Hook Out", "10 Hampelmann"]; 
 
 const SURFACES = [
   { id: "ground", label: "Ground", phrase: "on the Ground", change: 1 },
@@ -55,15 +55,21 @@ const TRICKS = [
 
   { name: "Back Layout", level: 2, on: ALL, setups: BACK_SETUPS },
   { name: "Front Layout", level: 2, on: SOFT, setups: FRONT_SETUPS },
+  { name: "Flask kick", level: 2, on: ALL, setups: BACK_SETUPS },
+  { name: "Double Flash kick", level: 2, on: ALL, setups: BACK_SETUPS },
   { name: "Back Half", level: 2, on: ALL, setups: BACK_SETUPS },
   { name: "Barani", level: 2, on: ALL, setups: FRONT_SETUPS },
   { name: "Gainer", level: 2, on: ALL },
   { name: "Webster", level: 2, on: ALL },
+  { name: "Back Pike", level: 2, on: ALL, setups: BACK_SETUPS },
+  { name: "Front Pike", level: 2, on: ALL, setups: FRONT_SETUPS },
 
   { name: "Back Full", level: 3, on: ALL, setups: BACK_SETUPS },
   { name: "Front Full", level: 3, on: ALL, setups: FRONT_SETUPS },
   { name: "Cork", level: 3, on: ALL },
   { name: "Gainer Full", level: 3, on: ALL },
+  { name: "Backflip, max twisting", level: 2, on: ALL, setups: BACK_SETUPS },
+  { name: "Triple Flash Kick", level: 2, on: ALL, setups: BACK_SETUPS },
   { name: "B-Twist", level: 3, on: [...FLOOR, "trampoline"] },
   { name: "Double Back", level: 3, on: [...SOFT, "ground"], setups: BACK_SETUPS },
   { name: "Double Front", level: 3, on: SOFT, setups: FRONT_SETUPS },
@@ -71,6 +77,7 @@ const TRICKS = [
   { name: "Back Full Semi", level: 4, on: SOFT, setups: BACK_SETUPS },
   { name: "Rudy", level: 4, on: SOFT, setups: FRONT_SETUPS },
   { name: "Back Double Full", level: 4, on: SOFT, setups: BACK_SETUPS },
+  { name: "Quad Flash Kick", level: 2, on: ALL, setups: BACK_SETUPS },
   { name: "Front Double Full", level: 4, on: SOFT, setups: FRONT_SETUPS },
   { name: "Double Cork", level: 4, on: SOFT },
   { name: "Half Out", level: 4, on: SOFT, setups: FRONT_SETUPS },
@@ -80,6 +87,7 @@ const TRICKS = [
   { name: "Back Double Full Semi", level: 5, on: SOFT, setups: BACK_SETUPS },
   { name: "Randy", level: 5, on: SOFT, setups: FRONT_SETUPS },
   { name: "Back Triple Full", level: 5, on: SOFT, setups: BACK_SETUPS },
+  { name: "Quint Flash Kick", level: 2, on: ALL, setups: BACK_SETUPS },
   { name: "Adolph", level: 5, on: BIG, setups: BASIC_SETUPS },
   { name: "Full Full", level: 5, on: SOFT, setups: BACK_SETUPS },
   { name: "Triple Back", level: 5, on: BIG, setups: BASIC_SETUPS },
